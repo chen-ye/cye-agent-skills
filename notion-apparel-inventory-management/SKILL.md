@@ -1,5 +1,5 @@
 ---
-name: Notion Apparel Inventory Management
+name: notion-apparel-inventory-management
 description: This skill should be used when the user asks to "add gear to the inventory", "update the bike apparel database", "add [item name] to Notion", or manage the Bike & Outdoor Apparel Inventory. It provides the exact database IDs, property schemas, and research workflows required to accurately populate gear specifications.
 version: 0.1.0
 ---

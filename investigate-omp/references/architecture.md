@@ -72,7 +72,7 @@ To deliver sub-millisecond file scans and responsive TUI updates, OMP delegates 
 OMP features a flexible multi-agent architecture configured via `~/.omp/agent/config.yml`:
 
 ### A. Model Roles
-* **`default`**: Primary coding and orchestrator model (e.g., `rrllm/gemini-3.8-flash:high`).
+* **`default`**: Primary coding and orchestrator model (e.g., `rrllm/gemini-4-hydrogen:high`).
 * **`smol`**: Fast, low-latency model used for scout exploration, summaries, and title generation (e.g., `rrllm/gemini-3.5-flash-lite:medium`).
 * **`slow`**: Deep reasoning model for architecture planning and hard bug diagnosis (e.g., `litellm/google/gemini-3.1-pro-preview-customtools:high`).
 * **`plan`**: Specialized planning model used when `--plan` or `/plan` mode is active.
